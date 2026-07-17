@@ -50,7 +50,7 @@ Motion_prediction/
 
 1. **Clone the repository**
 ```bash
-git clone <https://github.com/Vedhesh418/advanced-motion-planning-prediction-multi-terrain.git>
+git clone https://github.com/Vedhesh418/advanced-motion-planning-prediction-multi-terrain.git
 cd Motion_prediction
 ```
 
